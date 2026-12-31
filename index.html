@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=overlays-content">
+  <script>
+    // iPhones zoom the page when a text field is tapped. This stops that; pinching in and out still works there.
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1)) document.querySelector('meta[name=viewport]').content += ', maximum-scale=1';
+  </script>
+  <title>KORIQO Team Up</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A fundraising partnership for your team, club or organization.">
+  <meta name="theme-color" content="#434343">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KORIQO Team Up">
+  <meta property="og:description" content="A fundraising partnership for your team, club or organization.">
+  <meta property="og:image" content="https://technical-response-inc.github.io/koriqo-teamup/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/index-DqZEaa4i.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DparSDv8.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- TEMPORARY: mark reconstructed and wordmark set by hand from a screenshot. Replace with the supplied vector logo. -->
+  <symbol id="logo" viewBox="0 0 4412 978">
+    <path fill-rule="evenodd" d="M746.4 142.3 958.1 508.9A312.7 312.7 0 0 1 687.3 978H312.7A312.7 312.7 0 0 1 41.9 508.9L253.6 142.3A284.5 284.5 0 0 1 746.4 142.3ZM597.9 210.5A113 113 0 0 0 402.1 210.5L261.8 453.5A275 275 0 1 0 738.2 453.5Z"/>
+    <path transform="translate(1235 196) scale(.8)" d="M717 729 395 314 686 0H509L224 320V0H74V729H224V485L299 407L538 729ZM1450 369C1450 149 1311 -12 1098 -12C884 -12 748 155 748 364C748 582 885 741 1099 741C1311 741 1450 582 1450 369ZM1300 368C1300 517 1219 613 1099 613C978 613 898 517 898 364C898 217 978 116 1099 116C1222 116 1300 216 1300 368ZM2149 729V702C2126 689 2117 674 2117 642C2113 427 2109 417 2016 377C2098 345 2139 286 2139 197C2139 84 2072 0 1943 0H1552V729H1702V440H1874C1939 440 1967 466 1967 527L1965 604C1965 672 1969 694 1988 729ZM1989 218C1989 283 1968 315 1883 315H1702V125H1883C1965 125 1989 155 1989 218ZM2393 729V0H2243V729ZM3189 691 3109 615C3158 555 3189 460 3189 362C3189 147 3051 -12 2838 -12C2625 -12 2487 145 2487 364C2487 583 2626 741 2838 741C2913 741 2969 726 3027 691L3113 772ZM3039 365C3039 425 3028 474 3006 518L2924 440L2848 521L2925 594C2902 606 2869 613 2837 613C2717 613 2637 517 2637 364C2637 211 2717 116 2838 116C2960 116 3039 216 3039 365ZM3950 369C3950 149 3811 -12 3598 -12C3384 -12 3248 155 3248 364C3248 582 3385 741 3599 741C3811 741 3950 582 3950 369ZM3800 368C3800 517 3719 613 3599 613C3478 613 3398 517 3398 364C3398 217 3478 116 3599 116C3722 116 3800 216 3800 368Z"/>
+  </symbol>
+  <symbol id="tri" viewBox="0 0 100 100"><path d="M89.3 63.4 34.6 95A15.5 15.5 0 0 1 11.3 81.6V18.4A15.5 15.5 0 0 1 34.6 5L89.3 36.6A15.5 15.5 0 0 1 89.3 63.4Z"/></symbol>
+</svg>
+
+<main id="app">
+  <div class="bg" data-s="setup" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true"></div>
+  <div class="ghosts" aria-hidden="true"><div></div></div>
+  <div class="story" aria-hidden="true"><p class="story__who"><i></i><span><b data-team></b>KORIQO provided these bottles</span></p><p class="story__txt">New bottles.<br>Who’s in?</p></div>
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <header class="top"><p class="logo"><svg viewBox="0 0 4412 978" role="img" aria-label="KORIQO"><use href="#logo"/></svg><span>Team Up</span></p><button type="button" class="hook"></button></header>
+
+  <section class="scene" data-s="setup" aria-label="Your team">
+    <div class="intro"><p class="lede">A fundraising partnership for your team, club or organization.</p><p class="bait"><b></b> <span></span></p></div>
+    <h1 class="h1"><span>Every bottle</span> <span>backs</span></h1>
+    <label class="pill">
+      <span class="pill__wheel" aria-hidden="true"><span></span></span>
+      <span class="pill__name" aria-hidden="true"></span>
+      <input id="team" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" aria-label="Your team's name">
+    </label>
+    <i class="at"></i>
+    <div class="setup">
+      <div class="colors" role="group" aria-labelledby="pick"><div class="colors__head"><span id="pick">Pick one or two team colors</span><button type="button" class="kit" id="kit">Next design</button></div><div class="colors__row"></div></div>
+      <div class="setup__row">
+        <button class="cap cap--go" id="start" type="button"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#tri"/></svg>Start</button>
+        <label class="cap cap--line" id="logoBtn"><span>Add logo</span><input type="file" accept="image/png,image/svg+xml,image/jpeg,image/webp"></label>
+        <label class="cap cap--line" id="designBtn"><span>Add design</span><input type="file" accept="image/png,image/svg+xml,image/jpeg,image/webp"></label>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" data-s="what" aria-label="What Team Up is" inert>
+    <h2 class="h2" data-wide="A fundraiser people|use every day." data-tall="A fundraiser|people use|every day."></h2>
+    <p class="who"></p>
+    <ol class="flow" data-ground></ol>
+  </section>
+
+  <section class="scene" data-s="split" aria-label="Who does what" inert>
+    <h2 class="h2" data-wide="You share a link.|We do the rest." data-tall="You share a link.|We do the rest."></h2>
+    <div class="you"><h3>You post something like this</h3><p class="post"></p><ul class="dont" aria-label="You don't have to"></ul></div>
+    <div class="we"><h3>KORIQO handles</h3><ul></ul></div>
+    <i class="at"></i>
+    <div class="band" data-ground><b></b><p></p></div>
+  </section>
+
+  <section class="scene" data-s="bottles" aria-label="Four bottle options" inert>
+    <div class="opts"><i class="opts__on"></i></div>
+    <p class="price"><b></b><span></span></p>
+    <p class="desc"><span></span> <b></b></p>
+    <i class="row" data-ground></i>
+    <div class="under"><div class="kinds"></div><label class="try"><span>Try a name</span><input type="text" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Try a name on the first bottle"></label><p class="more"></p><p class="specs"></p><p class="note"></p></div>
+  </section>
+
+  <section class="scene" data-s="raise" aria-label="What you could raise" inert>
+    <h2 class="h2" data-wide="What could|{team} raise?" data-tall="What could|{team} raise?" data-max="15"></h2>
+    <div class="tally"><div class="tally__text"><p class="sum"></p><div class="result"><p class="sub"></p><p class="goal"><b></b> of a <label>$<input inputmode="numeric" maxlength="6" aria-label="Fundraising goal in dollars"></label> goal</p></div></div><i class="at"></i></div>
+    <div class="mix" data-ground></div>
+    <div class="fine"><p></p><p></p></div>
+  </section>
+
+  <section class="scene" data-s="runs" aria-label="How a campaign runs" inert>
+    <h2 class="h2" data-wide="How a campaign runs." data-tall="How a|campaign runs."></h2>
+    <div class="lanes" data-ground><p class="lane lane--you">You</p><p class="lane lane--us">KORIQO</p></div>
+    <ol class="steps"></ol>
+  </section>
+
+  <section class="scene" data-s="free" aria-label="How to get your first 20 free" inert>
+    <h2 class="h2" data-wide="Your first 20|team bottles, free." data-tall="Your first 20|team bottles,|free."></h2>
+    <div class="crowd" aria-hidden="true"></div>
+    <div class="offer" data-ground><ol class="deal"></ol><p class="terms"></p></div>
+  </section>
+
+  <section class="scene" data-s="post" aria-label="What you do with them" inert>
+    <h2 class="h2" data-wide="Then show|them off." data-tall="Then show|them off."></h2>
+    <div class="duo"><ul class="tasks"></ul><i class="frame"></i></div>
+    <div class="band" data-ground><b></b><p></p></div>
+  </section>
+
+  <section class="scene" data-s="need" aria-label="What we need from you" inert>
+    <h2 class="h2" data-wide="What we need|from you." data-tall="What we need|from you."></h2>
+    <ul class="needs"></ul>
+    <i class="at"></i>
+    <p class="ready" data-ground><b>0/4</b><span>ready. Tap what you already have.</span></p>
+  </section>
+
+  <section class="scene" data-s="grow" aria-label="Keep it going" inert>
+    <h2 class="h2" data-wide="Next season,|do it again." data-tall="Next season,|do it again."></h2>
+    <p class="lead"></p>
+    <div class="notes"></div>
+    <i class="row"></i>
+  </section>
+
+  <section class="scene" data-s="ask" aria-label="Questions teams ask" inert>
+    <h2 class="h2" data-wide="Questions teams ask." data-tall="Questions|teams ask."></h2>
+    <div class="qs"><i class="qs__on"></i></div>
+    <p class="ans" aria-live="polite"><span></span></p>
+  </section>
+
+  <section class="scene" data-s="start" aria-label="Get started" inert>
+    <h2 class="h2" data-wide="Let’s team up,|{team}." data-tall="Let’s team up,|{team}."></h2>
+    <p class="close"></p>
+    <p class="ask20"></p>
+    <p class="picks"></p>
+    <div class="go"><a class="cap cap--volt" id="apply" target="_blank" rel="noopener">Apply now</a><button type="button" class="cap cap--line" id="share">Share this page</button></div>
+    <a class="qr" target="_blank" rel="noopener" aria-label="Open the application page"><svg aria-hidden="true"></svg><span>Scan to apply<small>koriqo.com/pages/teamup</small></span></a>
+    <i class="at"></i>
+    <p class="legal" data-ground></p>
+  </section>
+
+  <div class="spin" role="slider" tabindex="0" aria-label="Turn the bottle" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></div>
+
+  <nav class="player" aria-label="Presentation">
+    <button type="button" class="player__bars" aria-label="Jump to a section" aria-expanded="false"></button>
+    <button type="button" class="player__b" data-prev aria-label="Back"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#tri" transform="rotate(180 50 50)"/></svg></button>
+    <button type="button" class="player__b player__b--main" data-toggle aria-label="Pause">
+      <svg class="i-play" viewBox="0 0 100 100" aria-hidden="true"><use href="#tri"/></svg>
+      <svg class="i-pause" viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="6" width="27" height="88" rx="10"/><rect x="59" y="6" width="27" height="88" rx="10"/></svg>
+    </button>
+    <button type="button" class="player__b" data-next aria-label="Next"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#tri"/></svg></button>
+    <div class="menu" hidden></div>
+  </nav>
+  <p class="turn">Turn your phone upright.</p>
+</main>
+</body>
+</html>
